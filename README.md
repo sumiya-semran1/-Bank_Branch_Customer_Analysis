@@ -17,7 +17,6 @@ A retail and small-business bank has grown its lending quickly. Management wants
 | `sql/` | 11 SQL queries: joins, CTEs, window functions (`RANK`, running shares), CASE logic and UNION ALL |
 | `bank_analysis.ipynb` | Runs the queries, draws the charts, runs two significance tests, ends with findings and recommendations |
 | `dashboard/bank_dashboard.xlsx` | Dashboard with KPI cards and 6 charts, a branch scorecard and data sheets, all calculated with formulas |
-| `powerbi/` | Everything needed for the Power BI version of the dashboard: ready-to-load tables, DAX measures, a colour theme, a page layout and a step-by-step build guide |
 | `images/` | Charts saved from the notebook |
 
 ## Key findings
@@ -66,7 +65,6 @@ The Excel dashboard opens in Excel or LibreOffice with no setup.
 ├── data/        branches.csv, customers.csv, accounts.csv, loans.csv, bank.db, generate_data.py
 ├── sql/         11 analysis queries
 ├── dashboard/   bank_dashboard.xlsx
-├── powerbi/     data/, measures.dax, theme.json, layout_wireframe.png, BUILD_GUIDE.md
 └── images/
 ```
 
