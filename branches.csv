@@ -1,0 +1,41 @@
+branch_id,branch_name,city,region,branch_type,opened_year
+BR01,Hyderabad Main,Hyderabad,South,Urban,2022
+BR02,Bengaluru Main,Bengaluru,South,Urban,2015
+BR03,Chennai Main,Chennai,South,Urban,2014
+BR04,Kochi Main,Kochi,South,Urban,2017
+BR05,Coimbatore Main,Coimbatore,South,Semi-urban,2021
+BR06,Vijayawada Main,Vijayawada,South,Semi-urban,2022
+BR07,Madurai Main,Madurai,South,Rural,2012
+BR08,Mysuru Main,Mysuru,South,Semi-urban,2012
+BR09,Delhi Main,Delhi,North,Urban,2016
+BR10,Lucknow Main,Lucknow,North,Urban,2017
+BR11,Jaipur Main,Jaipur,North,Urban,2012
+BR12,Chandigarh Main,Chandigarh,North,Urban,2013
+BR13,Dehradun Main,Dehradun,North,Semi-urban,2022
+BR14,Kanpur Main,Kanpur,North,Rural,2020
+BR15,Agra Main,Agra,North,Semi-urban,2021
+BR16,Kolkata Main,Kolkata,East,Urban,2016
+BR17,Bhubaneswar Main,Bhubaneswar,East,Urban,2014
+BR18,Patna Main,Patna,East,Semi-urban,2011
+BR19,Ranchi Main,Ranchi,East,Semi-urban,2018
+BR20,Guwahati Main,Guwahati,East,Semi-urban,2016
+BR21,Siliguri Main,Siliguri,East,Rural,2014
+BR22,Mumbai Main,Mumbai,West,Urban,2011
+BR23,Pune Main,Pune,West,Urban,2016
+BR24,Ahmedabad Main,Ahmedabad,West,Urban,2008
+BR25,Surat Main,Surat,West,Urban,2008
+BR26,Nagpur Main,Nagpur,West,Semi-urban,2009
+BR27,Nashik Main,Nashik,West,Rural,2021
+BR28,Bhopal Main,Bhopal,Central,Urban,2013
+BR29,Indore Main,Indore,Central,Urban,2009
+BR30,Raipur Main,Raipur,Central,Semi-urban,2008
+BR31,Jabalpur Main,Jabalpur,Central,Rural,2023
+BR32,Hyderabad Branch 2,Hyderabad,South,Urban,2020
+BR33,Bengaluru Branch 2,Bengaluru,South,Urban,2010
+BR34,Chennai Branch 2,Chennai,South,Urban,2020
+BR35,Delhi Branch 2,Delhi,North,Urban,2017
+BR36,Jaipur Branch 2,Jaipur,North,Urban,2008
+BR37,Kolkata Branch 2,Kolkata,East,Urban,2010
+BR38,Mumbai Branch 2,Mumbai,West,Urban,2016
+BR39,Pune Branch 2,Pune,West,Urban,2019
+BR40,Ahmedabad Branch 2,Ahmedabad,West,Urban,2014
